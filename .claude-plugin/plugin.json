@@ -1,0 +1,9 @@
+{
+  "name": "code-change-blast-radius",
+  "version": "0.1.0",
+  "description": "Ranks how far each code edit reaches (local, contained, shared, atomic) and shows a tier icon under the edit.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "pegah-eizad"
+  }
+}

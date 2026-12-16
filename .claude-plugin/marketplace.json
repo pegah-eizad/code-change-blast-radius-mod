@@ -1,0 +1,13 @@
+{
+  "name": "code-change-blast-radius",
+  "owner": {
+    "name": "pegah-eizad"
+  },
+  "plugins": [
+    {
+      "name": "code-change-blast-radius",
+      "source": "./"
+    }
+  ],
+  "description": "Shows how far each code edit Claude makes can reach."
+}
